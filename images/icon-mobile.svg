@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mobile management app icon">
+  <rect x="16" y="6" width="32" height="52" rx="8" fill="#0F1B31" stroke="#00D28F" stroke-width="2"/>
+  <rect x="22" y="14" width="20" height="30" rx="3" fill="#142844"/>
+  <circle cx="32" cy="50" r="3" fill="#00A3FF"/>
+  <path d="M24 24H40M24 30H36M24 36H34" stroke="#DDEEFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

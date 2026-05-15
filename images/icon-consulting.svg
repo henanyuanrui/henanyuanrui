@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consulting services icon">
+  <circle cx="22" cy="24" r="8" fill="#00A3FF"/>
+  <circle cx="42" cy="24" r="8" fill="#00D28F"/>
+  <rect x="14" y="36" width="36" height="14" rx="7" fill="#0F1B31" stroke="#E6F2FF" stroke-width="2"/>
+  <path d="M22 24H42" stroke="#E6F2FF" stroke-width="2"/>
+</svg>
